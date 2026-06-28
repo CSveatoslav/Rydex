@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cart</title>
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="Cart-page.css">
+</head>
+<body>
+     <section class="hero">
+
+       <header class="navbar">
+
+    <a href="homepage.html" class="logo">
+        <img src="logo.svg" alt="">
+    </a>
+
+    <nav class="nav-links">
+        <a href="homepage.html">HOME</a>
+        <a href="Rentals-page.html">RENTALS</a>
+        <a href="About-page.html">ABOUT</a>
+        <a href="blog-page.html">BLOG</a>
+        <a href="Contact-page.html">CONTACT</a>
+    </nav>
+
+    <div class="nav-right">
+        <img src="Search.svg" alt="">
+<a href="Favourite-page.html" style="position:relative;">
+    <img src="Heart.svg" alt="">
+    <span class="wishlist-count" style="position:absolute;top:-8px;right:-10px;background:#d60000;color:#fff;font-size:11px;font-weight:700;width:20px;height:20px;border-radius:50%;display:none;align-items:center;justify-content:center;">0</span>
+</a>
+
+<a href="Cart-page.html" style="position:relative;">
+    <img src="Bag 2.svg" alt="">
+    <span class="cart-count" style="position:absolute;top:-8px;right:-10px;background:#d60000;color:#fff;font-size:11px;font-weight:700;width:20px;height:20px;border-radius:50%;display:none;align-items:center;justify-content:center;">0</span>
+</a>
+
+        <a href="Shop-page.html" class="shop-btn">SHOP</a>
+    </div>
+
+</header>
+    </section>
+    <section class="cart-section">
+
+    <div class="container">
+
+        <!-- ================= HEADER ================= -->
+
+        <div class="cart-header">
+
+            <h2>
+                YOUR <span>GARAGE</span>
+            </h2>
+
+            <p>
+                Review your selection of elite engineering.
+            </p>
+
+        </div>
+
+        <!-- ================= CONTENT ================= -->
+
+        <div class="cart-layout">
+
+            <!-- PRODUCTS -->
+
+            <div class="cart-products" id="cart-products">
+
+                <!-- Produsele se generează dinamic prin Rydex.js -->
+
+                <!-- MESAJ COȘ GOL -->
+                <div id="cart-empty" style="display:none;text-align:center;padding:60px 20px;color:#8b8b8b;">
+                    <p style="font-size:48px;margin-bottom:20px;">🛒</p>
+                    <h3 style="color:#fff;font-size:24px;margin-bottom:10px;">Coșul tău este gol</h3>
+                    <p style="font-size:14px;">Adaugă produse din magazin!</p>
+                    <a href="Shop-page.html"
+                       style="display:inline-block;margin-top:24px;padding:14px 36px;
+                              border:1px solid #d60000;color:#fff;text-decoration:none;
+                              font-weight:700;font-size:12px;letter-spacing:1px;
+                              transition:.3s;"
+                       onmouseover="this.style.background='#d60000'"
+                       onmouseout="this.style.background='transparent'">
+                       MERGI LA SHOP
+                    </a>
+                </div>
+
+            </div>
+
+            <!-- SUMMARY -->
+
+            <aside class="summary-card">
+
+                <h3>
+                    ORDER SUMMARY
+                </h3>
+
+                <div class="summary-row">
+
+                    <span>Subtotal</span>
+
+                    <strong id="cart-subtotal">$0.00</strong>
+
+                </div>
+
+                <div class="summary-row">
+
+                    <span>Estimated Tax</span>
+
+                    <strong id="cart-tax">$0.00</strong>
+
+                </div>
+
+                <div class="summary-row">
+
+                    <span>Shipping</span>
+
+                    <strong>FREE</strong>
+
+                </div>
+
+                <div class="summary-total">
+
+                    <span>TOTAL</span>
+
+                    <strong id="cart-total">$0.00</strong>
+
+                </div>
+
+                <a href="#" class="checkout-btn">
+
+                    PROCEED TO CHECKOUT
+
+                </a>
+
+                <div class="summary-features">
+
+                    <p>✓ Secure Encrypted Payment</p>
+
+                    <p>✓ Free Shipping Included</p>
+
+                    <p>✓ 30-Day Return Policy</p>
+
+                </div>
+
+            </aside>
+
+        </div>
+
+    </div>
+
+</section>
+<footer class="footer">
+
+    <div class="container">
+
+        <div class="footer-grid">
+
+            <div class="footer-brand">
+
+                <a href="homepage.html" class="footer-logo">
+                    VELOCITY
+                </a>
+
+                <p>
+                    © 2024 VELOCITY MOTORS.<br>
+                    ENGINEERED FOR ADRENALINE.
+                </p>
+
+            </div>
+
+            <div class="footer-links">
+
+                <a href="Shop-page.html">Inventory</a>
+                <a href="Rentals-page.html">Rental Fleet</a>
+
+            </div>
+
+            <div class="footer-links">
+
+                <a href="About-page.html">Our Story</a>
+                <a href="Rentals-page.html">Maintenance</a>
+
+            </div>
+
+            <div class="footer-links">
+
+                <a href="About-page.html">Privacy Policy</a>
+                <a href="About-page.html">Terms of Service</a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</footer>
+<script src="Rydex.js"></script>
+</body>
+</html>

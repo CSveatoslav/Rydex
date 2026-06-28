@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop</title>
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="Shop-page.css">
+</head>
+<body>
+     <section class="hero">
+
+        <header class="navbar">
+
+    <a href="homepage.html" class="logo">
+        <img src="logo.svg" alt="">
+    </a>
+
+    <nav class="nav-links">
+        <a href="homepage.html">HOME</a>
+        <a class="active" href="Rentals-page.html">RENTALS</a>
+        <a href="About-page.html">ABOUT</a>
+        <a href="blog-page.html">BLOG</a>
+        <a href="Contact-page.html">CONTACT</a>
+    </nav>
+
+    <div class="nav-right">
+        <img src="Search.svg" alt="">
+<a href="Favourite-page.html" style="position:relative;">
+    <img src="Heart.svg" alt="">
+    <span class="wishlist-count" style="position:absolute;top:-8px;right:-10px;background:#d60000;color:#fff;font-size:11px;font-weight:700;width:20px;height:20px;border-radius:50%;display:none;align-items:center;justify-content:center;">0</span>
+</a>
+
+<a href="Cart-page.html" style="position:relative;">
+    <img src="Bag 2.svg" alt="">
+    <span class="cart-count" style="position:absolute;top:-8px;right:-10px;background:#d60000;color:#fff;font-size:11px;font-weight:700;width:20px;height:20px;border-radius:50%;display:none;align-items:center;justify-content:center;">0</span>
+</a>
+
+        <a href="Shop-page.html" class="shop-btn">SHOP</a>
+    </div>
+
+</header>
+    </section>
+
+   <section class="shop-section">
+
+    <div class="container">
+
+        <!-- HEADER -->
+
+        <div class="shop-header">
+
+            <div>
+
+                <h2>INVENTORY</h2>
+
+                <p>
+                    Discover elite machines engineered for the apex.
+                    142 motorcycles available.
+                </p>
+
+            </div>
+
+            <select class="sort-select">
+
+                <option>Sort By: Newest Arrivals</option>
+                <option>Price: Low to High</option>
+                <option>Price: High to Low</option>
+
+            </select>
+
+        </div>
+
+        <!-- CONTENT -->
+
+        <div class="shop-layout">
+
+            <!-- SIDEBAR -->
+
+            <aside class="shop-sidebar">
+
+                <h3>FILTERS</h3>
+
+                <a href="#" class="reset-filter">
+                    RESET
+                </a>
+
+                <div class="filter-group">
+
+                    <h4>BRAND</h4>
+
+                    <label><input type="checkbox" checked> Ducati (24)</label>
+                    <label><input type="checkbox"> Yamaha (31)</label>
+                    <label><input type="checkbox"> Kawasaki (18)</label>
+                    <label><input type="checkbox"> BMW (27)</label>
+                    <label><input type="checkbox"> Honda (20)</label>
+
+                </div>
+
+                <div class="filter-group">
+
+                    <h4>PRICE RANGE</h4>
+
+                    <input type="range">
+
+                    <div class="price-values">
+
+                        <span>$8,000</span>
+                        <span>$38,000</span>
+
+                    </div>
+
+                </div>
+
+                <div class="filter-group">
+
+                    <h4>POWER</h4>
+
+                    <div class="double-input">
+
+                        <input type="text" placeholder="150 HP">
+                        <input type="text" placeholder="250 HP">
+
+                    </div>
+
+                </div>
+
+                <div class="filter-group">
+
+                    <h4>YEAR</h4>
+
+                    <div class="double-input">
+
+                        <input type="text" placeholder="2018">
+                        <input type="text" placeholder="2025">
+
+                    </div>
+
+                </div>
+
+            </aside>
+
+            <!-- PRODUCTS -->
+
+            <div class="products-grid">
+
+                <!-- CARD 1 -->
+                <article class="shop-card"
+                    data-id="panigale-v4"
+                    data-name="Panigale V4"
+                    data-price="24,495"
+                    data-image="Poza-card1.png">
+
+                    <button class="btn-wishlist shop-wishlist">♡</button>
+                    <img src="Poza-card1.png" alt="">
+
+                    <div class="card-content">
+
+                        <div class="card-top">
+
+                            <span>DUCATI</span>
+
+                            <strong>$24,495</strong>
+
+                        </div>
+
+                        <h3>Panigale V4</h3>
+
+                        <ul class="bike-info">
+
+                            <li>2024</li>
+                            <li>1,103 cc</li>
+                            <li>215 HP</li>
+                            <li>850 mi</li>
+
+                        </ul>
+
+                        <div class="shop-card-actions">
+                            <a href="Product-page.html">VIEW DETAILS</a>
+                            <button class="btn-add-cart">ADD TO CART</button>
+                        </div>
+
+                    </div>
+
+                </article>
+
+                <!-- CARD 2 -->
+                <article class="shop-card"
+                    data-id="s1000rr"
+                    data-name="S1000 RR"
+                    data-price="22,990"
+                    data-image="Poza-card1.png">
+
+                    <button class="btn-wishlist shop-wishlist">♡</button>
+                    <img src="Poza-card1.png" alt="">
+
+                    <div class="card-content">
+
+                        <div class="card-top">
+
+                            <span>BMW</span>
+
+                            <strong>$22,990</strong>
+
+                        </div>
+
+                        <h3>S1000 RR</h3>
+
+                        <ul class="bike-info">
+
+                            <li>2023</li>
+                            <li>999 cc</li>
+                            <li>205 HP</li>
+                            <li>1,450 mi</li>
+
+                        </ul>
+
+                        <div class="shop-card-actions">
+                            <a href="Product-page.html">VIEW DETAILS</a>
+                            <button class="btn-add-cart">ADD TO CART</button>
+                        </div>
+
+                    </div>
+
+                </article>
+
+                <!-- CARD 3 -->
+                <article class="shop-card"
+                    data-id="yzf-r1m"
+                    data-name="YZF-R1M"
+                    data-price="19,750"
+                    data-image="Poza-card1.png">
+
+                    <button class="btn-wishlist shop-wishlist">♡</button>
+                    <img src="Poza-card1.png" alt="">
+
+                    <div class="card-content">
+
+                        <div class="card-top">
+
+                            <span>YAMAHA</span>
+
+                            <strong>$19,750</strong>
+
+                        </div>
+
+                        <h3>YZF-R1M</h3>
+
+                        <ul class="bike-info">
+
+                            <li>2024</li>
+                            <li>998 cc</li>
+                            <li>200 HP</li>
+                            <li>980 mi</li>
+
+                        </ul>
+
+                        <div class="shop-card-actions">
+                            <a href="Product-page.html">VIEW DETAILS</a>
+                            <button class="btn-add-cart">ADD TO CART</button>
+                        </div>
+
+                    </div>
+
+                </article>
+
+                <!-- CARD 4 -->
+                <article class="shop-card"
+                    data-id="ninja-zx10r"
+                    data-name="Ninja ZX-10R"
+                    data-price="18,950"
+                    data-image="Poza-card1.png">
+
+                    <button class="btn-wishlist shop-wishlist">♡</button>
+                    <img src="Poza-card1.png" alt="">
+
+                    <div class="card-content">
+
+                        <div class="card-top">
+
+                            <span>KAWASAKI</span>
+
+                            <strong>$18,950</strong>
+
+                        </div>
+
+                        <h3>Ninja ZX-10R</h3>
+
+                        <ul class="bike-info">
+
+                            <li>2023</li>
+                            <li>998 cc</li>
+                            <li>203 HP</li>
+                            <li>2,100 mi</li>
+
+                        </ul>
+
+                        <div class="shop-card-actions">
+                            <a href="Product-page.html">VIEW DETAILS</a>
+                            <button class="btn-add-cart">ADD TO CART</button>
+                        </div>
+
+                    </div>
+
+                </article>
+
+                <!-- CARD 5 -->
+                <article class="shop-card"
+                    data-id="cbr1000rr-r"
+                    data-name="CBR1000RR-R"
+                    data-price="20,690"
+                    data-image="Poza-card1.png">
+
+                    <button class="btn-wishlist shop-wishlist">♡</button>
+                    <img src="Poza-card1.png" alt="">
+
+                    <div class="card-content">
+
+                        <div class="card-top">
+
+                            <span>HONDA</span>
+
+                            <strong>$20,690</strong>
+
+                        </div>
+
+                        <h3>CBR1000RR-R</h3>
+
+                        <ul class="bike-info">
+
+                            <li>2024</li>
+                            <li>999 cc</li>
+                            <li>214 HP</li>
+                            <li>620 mi</li>
+
+                        </ul>
+
+                        <div class="shop-card-actions">
+                            <a href="Product-page.html">VIEW DETAILS</a>
+                            <button class="btn-add-cart">ADD TO CART</button>
+                        </div>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </div>
+
+        <!-- PAGINATION -->
+
+        <div class="pagination">
+
+            <button>&lt;</button>
+
+            <button class="active">1</button>
+
+            <button>2</button>
+
+            <button>3</button>
+
+            <span>...</span>
+
+            <button>12</button>
+
+            <button>&gt;</button>
+
+        </div>
+
+    </div>
+
+</section>
+<footer class="footer">
+
+    <div class="container">
+
+        <div class="footer-grid">
+
+            <div class="footer-brand">
+
+                <a href="homepage.html" class="footer-logo">
+                    VELOCITY
+                </a>
+
+                <p>
+                    © 2024 VELOCITY MOTORS.<br>
+                    ENGINEERED FOR ADRENALINE.
+                </p>
+
+            </div>
+
+            <div class="footer-links">
+
+                <a href="Shop-page.html">Inventory</a>
+                <a href="Rentals-page.html">Rental Fleet</a>
+
+            </div>
+
+            <div class="footer-links">
+
+                <a href="About-page.html">Our Story</a>
+                <a href="Rentals-page.html">Maintenance</a>
+
+            </div>
+
+            <div class="footer-links">
+
+                <a href="About-page.html">Privacy Policy</a>
+                <a href="About-page.html">Terms of Service</a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</footer>
+<script src="Rydex.js"></script>
+</body>
+</html>
